@@ -18,14 +18,17 @@ Parallel execution of the algorithms is provided by the respective SPOTPY algori
 Basic functionality for data analysis of the inverse modelling process is provided out of the box.
 
 
-# Prerequisites
+# Overview
 
-- Python
-- Python packages:
-   - numpy
-   - pandas
-   - scipy
-   - matplotlib
-   - typing
-   - spotpy >=1.3.14
-- FDS 6 binary
+- [Dependencies](https://github.com/FireDynamics/propti/wiki/Dependencies)
+    - Information on software needed to utilise PROPTI.
+- [Getting Started](https://github.com/FireDynamics/propti/wiki/getting-started)
+    - Introduction on how to use PROPTI, with examples.
+- [Technical Documentation](https://github.com/FireDynamics/propti/wiki/Technical-Documentation)
+    - Provides a detailed overview over the PROPTI scripts.
+- [Parallel Computing](https://github.com/FireDynamics/propti/wiki/parallel-computing)
+    - Introduction on how to utilise parallel computation with PROPTI.
+- [High Performance Computing](https://github.com/FireDynamics/propti/wiki/high-performance-computing)
+    - Describes how to use PROPTI on large-scale computing clusters (supercomputer). Focus is set on the usage of [JURECA](http://www.fz-juelich.de/ias/jsc/EN/Expertise/Supercomputers/JURECA/JURECA_node.html).
+- [PROPTI Data Structure](https://github.com/FireDynamics/propti/wiki/propti-data-structure)
+    - Overview on how different parts of PROPTI are connected together by exposing the hierarchical structure.
