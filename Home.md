@@ -20,6 +20,10 @@ Basic functionality for data analysis of the inverse modelling process is provid
 
 # Overview
 
+The PROPTI scripts are written in Python 3.x. Emphasis has been put into compatibility with different operating systems (Mac OS, Linux and Windows) by utilisation of the os package. On the most basic level the scripts provide definition of data structures and elementary functions that are used throughout the package. 
+
+The scripts are open source and participation, in order to maintain their code or add further functionality, is very welcome. For you to work on the scripts, keep in mind there are some code style conventions to be maintained for the PROPTI framework. In general the style guide for Python code [PEP 8](https://www.python.org/dev/peps/pep-0008/#maximum-line-length) is to be followed.
+
 - [Dependencies](https://github.com/FireDynamics/propti/wiki/Dependencies)
     - Information on software needed to utilise PROPTI.
 - [Getting Started](https://github.com/FireDynamics/propti/wiki/getting-started)
