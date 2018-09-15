@@ -18,6 +18,14 @@ Parallel execution of the algorithms is provided by the respective SPOTPY algori
 Basic functionality for data analysis of the inverse modelling process is provided out of the box.
 
 
+# Citation
+
+PROPTI is listed to ZENODO to get Data Object Identifiers (DOI) and allow for citations in scientific papers. You can find the necessary information here: 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1188757.svg)](https://doi.org/10.5281/zenodo.1188757)
+
+
+
 # Overview
 
 The PROPTI scripts are written in Python 3.x. Emphasis has been put into compatibility with different operating systems (Mac OS, Linux and Windows) by utilisation of the os package. On the most basic level the scripts provide definition of data structures and elementary functions that are used throughout the package. 
