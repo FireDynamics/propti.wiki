@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Introduction
 
 PROPTI is a Python module, written in Python 3.x. It provides a frame work for inverse modelling (or optimisation) of parameters in computer simulation. It's focused on handling the communication between simulation software and optimisation algorithms. 
