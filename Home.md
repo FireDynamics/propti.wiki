@@ -42,3 +42,9 @@ The scripts are open source and participation, in order to maintain their code o
     - Describes how to use PROPTI on large-scale computing clusters (supercomputer). Focus is set on the usage of [JURECA](http://www.fz-juelich.de/ias/jsc/EN/Expertise/Supercomputers/JURECA/JURECA_node.html).
 - [PROPTI Data Structure](https://github.com/FireDynamics/propti/wiki/propti-data-structure)
     - Overview on how different parts of PROPTI are connected together by exposing the hierarchical structure.
+
+
+# Publications
+
+The following publications are available:
+- Conference paper ESFSS 2018, Nancy (France): [PROPTI – A Generalised Inverse Modelling Framework](https://www.researchgate.net/publication/327655651_PROPTI_-_A_Generalised_Inverse_Modelling_Framework)
