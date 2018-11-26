@@ -410,18 +410,20 @@ The above CSV file can be used to create simulation input files with `--extracto
 
 
 
+<!-- THE FOLLOWING IS DEPRECATED AND NEEDS TO BE REMOVED AFTER INFORMATION WAS TRANSFERRED TO OTHER FUNCTIONALITY!
 
 By running the python script `propti_analyse.py` as shown below, a simple output plot will be generated.
 
 Following arguments can be used:
 
-`--plot_like_values` generates a plot for the fitness values against evaluations and a single plot for every optimized parameter value against evaluations.
+`--plot_para_values` generates a plot for the fitness values against evaluations and a single plot for every optimized parameter value against evaluations.
 
 ```bash
-python3 ../../propti_analyse.py . --plot_like_values
+python3 ../../propti_analyse.py . --plot_para_values
 ```
 
-![plot_like1](/uploads/c224d6cb4162cbbe1bfb7480a9f0caef/plot_like1.png)
+![plot_like1](/uploads/c224d6cb4162cbbe1bfb7480a9f0caef/plot_like1.png) -->
+
 
 *Plot of fitness against evaluations*
 
