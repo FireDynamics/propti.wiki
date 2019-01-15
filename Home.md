@@ -48,3 +48,5 @@ The scripts are open source and participation, in order to maintain their code o
 
 The following publications are available:
 - Conference paper ESFSS 2018, Nancy (France): [PROPTI – A Generalised Inverse Modelling Framework](https://www.researchgate.net/publication/327655651_PROPTI_-_A_Generalised_Inverse_Modelling_Framework)
+
+- Data set for the ESFSS 2018, Nancy (France): [PROPTI – A Generalised Inverse Modelling Framework - Data Set](https://zenodo.org/record/2538851)
