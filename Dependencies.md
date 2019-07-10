@@ -8,7 +8,7 @@ While using PROPTI, there are some dependencies to be aware of:
    - scipy
    - matplotlib
    - typing
-   - spotpy >=1.3.14
+   - spotpy >=1.5
 - [SPOTPY](https://github.com/thouska/spotpy) is used as algorithm library and some other functionality, like MPI execution of algorithms and creating data bases.
 - For parallel computing, mpi4py is used.
 - FDS needs to be compiled without MPI (serial).
