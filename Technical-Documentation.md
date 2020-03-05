@@ -230,16 +230,19 @@ class propti.Relation
 The constructor of the `Relation` class accepts the following input:
 
 ```python
-propti.Relation(x_def: np.ndarray = None,
-                model: DataSource = None,
-                experiment: DataSource = None)
+propti.Relation(model: DataSource = None,
+                experiment: DataSource = None,
+                fitness_method: FitnessMethodInterface=None,
+                weight: float=1.0)
 ```
-
-* `x_def` The definition range of the data for both, the experimental and the model data.
 
 * `model` Data series that was produced by the model (simulation), which is to be compared to the experimental data. Will be initialised as empty `propti.DataSource`, if no input is provided.
 
 * `experiment` Data series of the experimental (target) data, which is to be compared to the model data. Will be initialised as empty `propti.DataSource`, if no input is provided.
+
+* `fitness_method` Fitness method used to compare experimental and model data
+
+* `weight` Weight factor for total fitness calculation
 
 ******
 ### Public Methods - `Relation`
