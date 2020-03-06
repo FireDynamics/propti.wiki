@@ -240,7 +240,11 @@ propti.Relation(model: DataSource = None,
 
 * `experiment` Data series of the experimental (target) data, which is to be compared to the model data. Will be initialised as empty `propti.DataSource`, if no input is provided.
 
-* `fitness_method` Fitness method used to compare experimental and model data
+* `fitness_method` Fitness method used to compare experimental and model data. Available Methods:
+
+     * `FitnessMethodRMSE(n_points = None, x_def_range = None, scale_fitness = True)`
+
+     * `FitnessMethodThreshold(threshold_type, threshold_value = None, threshold_range = None, scale_fitness = True)`
 
 * `weight` Weight factor for total fitness calculation
 
