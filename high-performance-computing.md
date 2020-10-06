@@ -46,7 +46,7 @@ Once you are logged in, you can list the available modules (just for information
 module avail
 ```
 
-The following section outlines the needed procedure to load modules. For convenience, there is a script containing all needed modules here [jureca.modules](resources/jureca/jureca.modules). 
+The following section outlines the needed procedure to load modules. For convenience, there is a script containing all needed modules here [jureca.modules](https://github.com/FireDynamics/propti/blob/master/resources/jureca/jureca.modules). 
 
 **Note**: These modules can also be loaded from within a batch script, an example script is provided [jureca.modules](resources/jureca.modules) as well.
 
