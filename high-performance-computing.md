@@ -48,7 +48,7 @@ module avail
 
 The following section outlines the needed procedure to load modules. For convenience, there is a script containing all needed modules here [jureca.modules](https://github.com/FireDynamics/propti/blob/master/resources/jureca/jureca.modules). 
 
-**Note**: These modules can also be loaded from within a batch script, an example script is provided [jureca.modules](resources/jureca.modules) as well.
+**Note**: These modules can also be loaded from within a batch script, an example script is provided [jureca.modules](../blob/master/resources/jureca/jureca.modules) as well.
 
 <!-- 
 First, you need to load a python version, here 3.6.3, as follows:
