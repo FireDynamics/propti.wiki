@@ -1,4 +1,4 @@
-[[_TOC_]]
+Here a brief introduction is provided for how to run job  on high performance computing clusters (supercomputers), with [JURECA](https://www.fz-juelich.de/ias/jsc/EN/Expertise/Supercomputers/JURECA/JURECA_node.html) used as an example.
 
 # Information on JURECA
 
@@ -35,10 +35,10 @@ scp -r user@host:/path/to/remote/directory localdirectory
 Clone the PROPTI repository
 
 ```bash
-git clone https://gitlab.version.fz-juelich.de/inverseproblemsinfiremodeling/propti.git
+git clone https://github.com/FireDynamics/propti.git
 ```
 
-The JURECA system supports a module environment, which allows to choose various versions of software, like compilers, MPI and other libraries.
+The JURECA system supports [environment modules](https://modules.readthedocs.io/en/latest/), which allow to choose various versions of software, like compilers, MPI and other libraries.
 
 Once you are logged in, you can list the available modules (just for information) with
 
@@ -46,7 +46,7 @@ Once you are logged in, you can list the available modules (just for information
 module avail
 ```
 
-The following section outlines the needed procedure to load modules. For convenience, there is a script containing all needed modules here [jureca.modules](resources/jureca.modules). 
+The following section outlines the needed procedure to load modules. For convenience, there is a script containing all needed modules here [jureca.modules](resources/jureca/jureca.modules). 
 
 **Note**: These modules can also be loaded from within a batch script, an example script is provided [jureca.modules](resources/jureca.modules) as well.
 
