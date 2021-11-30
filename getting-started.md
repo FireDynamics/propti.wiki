@@ -138,7 +138,7 @@ The finalised FDS input template is shown below.
 
 ## PROPTI Input File
 
-Now, since the simulation software input file and the experimental data file are prepared, it is time to set up the IMP. The example file is called `input.py` and can be found in `propti/examples/01_getting_started/`.
+Now, since the simulation software input file and the experimental data file are prepared, it is time to set up the IMP. The example file is called `input.py` and can be found in `propti/examples/tga_analysis_01/`.
 
 Within the PROPTI input file there are in general three types of parameter sets need to be specified:
 
