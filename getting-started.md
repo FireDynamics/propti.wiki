@@ -21,7 +21,7 @@ After the IMP is completed, or even during the run, the progress can be assessed
 
 Effort was also put into providing some means of sensitivity analysis of the optimisation parameters. By performing the analysis the user may be able to reduce the amount of parameters needed for the IMP, with the benefit of saving computational resources. Even the reduction by one or two parameters may lead to significant savings.
 
-The three necessary files (FDS template, fabricated experimental data and PROPTI input) for this tutorial are provided in the `propti/examples/01_getting_started/` directory.
+The three necessary files (FDS template, fabricated experimental data and PROPTI input) for this tutorial are provided in the `propti/examples/tga_analysis_01/` directory.
 
 ## Experimental Data
 
@@ -30,7 +30,7 @@ For this tutorial, mock-up experimental data is provided. They are the result of
 
 ## Simulation Input Template
 
-For this example, FDS is utilised as simulation software. The simulation input file template is called `template_tga_01.fds` and can be found in `propti/examples/01_getting_started/`. An input file template for FDS, or any other simulation software, is created as follows: At first, an input file needs to be created that defines the desired simulation setup completely. It should contain all necessary aspects, like geometries, devices material model and so forth. When this file has been created it should be tested, to figure out if is processed correctly by FDS (or what ever program one intents to use) and does not rise any errors. After the testing concluded successful, values in the FDS input file can be substituted by placeholders. These function as markers for PROPTI, such that it can identify specific locations where values need to be written into the template.
+For this example, FDS is utilised as simulation software. The simulation input file template is called `template_tga_01.fds` and can be found in `propti/examples/tga_analysis_01/`. An input file template for FDS, or any other simulation software, is created as follows: At first, an input file needs to be created that defines the desired simulation setup completely. It should contain all necessary aspects, like geometries, devices material model and so forth. When this file has been created it should be tested, to figure out if is processed correctly by FDS (or what ever program one intents to use) and does not rise any errors. After the testing concluded successful, values in the FDS input file can be substituted by placeholders. These function as markers for PROPTI, such that it can identify specific locations where values need to be written into the template.
 
 As per convention, placeholders are simply character chains (strings) that are to be encapsulated by '#' characters. Between the two '#' an arbitrary string can be written, for example '#SoylentGreen#'.
 
@@ -276,7 +276,7 @@ Some options of the data base are exposed to the user as well. The name (`db_nam
 
 ## Preparation
 
-After the necessary files (simulation template, experimental data, PROPTI input) have been created, as discussed above, the first PROPTI step can be performed, which is implemented into the script `propti_prepare.py`. Information provided by `input.py` controls the preparation step. Assuming, the user starts in the example directory `propti/examples/01_getting_started/`, the preparation step is performed with the following command line input, providing the `input.py` as a parameter:
+After the necessary files (simulation template, experimental data, PROPTI input) have been created, as discussed above, the first PROPTI step can be performed, which is implemented into the script `propti_prepare.py`. Information provided by `input.py` controls the preparation step. Assuming, the user starts in the example directory `propti/examples/tga_analysis_01/`, the preparation step is performed with the following command line input, providing the `input.py` as a parameter:
 
 ```bash
 python3 ../../propti_prepare.py input.py
@@ -327,7 +327,7 @@ Once the `propti_prepare.py` script has been executed, the respective `propti.pi
 
 ## IMP Job Execution
 
-The execution of the IMP job is implemented into the `propti_run.py` script. To run the job, the following command has to be executed, assuming the example directory `propti/examples/01_getting_started/` as starting point.
+The execution of the IMP job is implemented into the `propti_run.py` script. To run the job, the following command has to be executed, assuming the example directory `propti/examples/tga_analysis_01/` as starting point.
 
 ```bash
 python3 ../../propti_run.py .
@@ -381,7 +381,7 @@ A convenient function is accessed with the option `--dump_plots` and needs a fur
 An example on how to call it is provided below (*note the `.` at the end of the line*): 
 
 ```bash
-JohnDoe@morgue:~/path/to/01_getting_started$ python3 ~/path/to/propti/propti_analyse.py --dump_plots .
+JohnDoe@morgue:~/path/to/tga_analysis_01$ python3 ~/path/to/propti/propti_analyse.py --dump_plots .
 ```
 
 ### Data Extraction
